@@ -5,6 +5,7 @@ import { clearSessionCookie, createSessionCookie, readSession } from './session'
 import type { AccessLogRow, AttemptRow, Env, GatewayRow, JobRow, TenantRow } from './types';
 
 export { GatewayHub };
+export { DashStats } from './dash';
 
 type Vars = { tenantId: string; gateway: GatewayRow };
 type Ctx = Context<{ Bindings: Env; Variables: Vars }>;
